@@ -9,7 +9,7 @@ import { getInjectable } from "@ogre-tools/injectable";
 import { action } from "mobx";
 import { toJS } from "../../../common/utils";
 import storeMigrationVersionInjectable from "../../../common/vars/store-migration-version.injectable";
-import createPersistentStorageInjectable from "../../persistent-storage/common/create.injectable";
+import { createCorePersistentStorageInjectionToken } from "../../persistent-storage/common/core-storage";
 import persistentStorageMigrationsInjectable from "../../persistent-storage/common/migrations.injectable";
 import { migrateLegacyThemePreferences } from "./migrate-legacy-theme-preferences";
 import { userPreferencesMigrationInjectionToken } from "./migrations-token";
@@ -25,7 +25,7 @@ export interface UserStoreModel {
 const userPreferencesPersistentStorageInjectable = getInjectable({
   id: "user-preferences-persistent-storage",
   instantiate: (di) => {
-    const createPersistentStorage = di.inject(createPersistentStorageInjectable);
+    const createPersistentStorage = di.inject(createCorePersistentStorageInjectionToken);
     const logger = di.inject(prefixedLoggerInjectable, "USER-PREFERENCES");
     const descriptors = di.inject(userPreferenceDescriptorsInjectable);
     const state = di.inject(userPreferencesStateInjectable);
@@ -55,6 +55,7 @@ const userPreferencesPersistentStorageInjectable = getInjectable({
         state.downloadCustomMirror = descriptors.downloadCustomMirror.fromStore(preferences.downloadCustomMirror);
         state.editorConfiguration = descriptors.editorConfiguration.fromStore(preferences.editorConfiguration);
         state.extensionRegistryUrl = descriptors.extensionRegistryUrl.fromStore(preferences.extensionRegistryUrl);
+        state.marketplaceIndexUrl = descriptors.marketplaceIndexUrl.fromStore(preferences.marketplaceIndexUrl);
         state.helmBinariesPath = descriptors.helmBinariesPath.fromStore(preferences.helmBinariesPath);
         state.helmServerSide = descriptors.helmServerSide.fromStore(preferences.helmServerSide);
         state.hiddenTableColumns = descriptors.hiddenTableColumns.fromStore(preferences.hiddenTableColumns);
@@ -91,6 +92,7 @@ const userPreferencesPersistentStorageInjectable = getInjectable({
             downloadCustomMirror: descriptors.downloadCustomMirror.toStore(state.downloadCustomMirror),
             editorConfiguration: descriptors.editorConfiguration.toStore(state.editorConfiguration),
             extensionRegistryUrl: descriptors.extensionRegistryUrl.toStore(state.extensionRegistryUrl),
+            marketplaceIndexUrl: descriptors.marketplaceIndexUrl.toStore(state.marketplaceIndexUrl),
             helmBinariesPath: descriptors.helmBinariesPath.toStore(state.helmBinariesPath),
             helmServerSide: descriptors.helmServerSide.toStore(state.helmServerSide),
             hiddenTableColumns: descriptors.hiddenTableColumns.toStore(state.hiddenTableColumns),

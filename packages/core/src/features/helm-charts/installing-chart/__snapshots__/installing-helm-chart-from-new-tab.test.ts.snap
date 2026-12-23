@@ -30,6 +30,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -641,6 +670,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -1158,7 +1216,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -1181,7 +1246,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -1194,7 +1266,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -1207,7 +1286,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -1220,7 +1306,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -1732,6 +1825,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -2249,7 +2371,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -2272,7 +2401,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -2285,7 +2421,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -2298,7 +2441,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -2311,7 +2461,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -2701,6 +2858,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -3218,7 +3404,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -3241,7 +3434,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -3254,7 +3454,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -3267,7 +3474,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -3280,7 +3494,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -3929,6 +4150,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -4446,7 +4696,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -4469,7 +4726,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -4482,7 +4746,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -4495,7 +4766,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -4508,7 +4786,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -5126,6 +5411,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -5643,7 +5957,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -5666,7 +5987,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -5679,7 +6007,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -5692,7 +6027,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -5705,7 +6047,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -6318,6 +6667,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -6835,7 +7213,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -6858,7 +7243,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -6871,7 +7263,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -6884,7 +7283,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -6897,7 +7303,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -7510,6 +7923,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -8027,7 +8469,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -8050,7 +8499,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -8063,7 +8519,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -8076,7 +8539,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -8089,7 +8559,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -8724,6 +9201,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -9241,7 +9747,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -9264,7 +9777,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -9277,7 +9797,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -9290,7 +9817,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -9303,7 +9837,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -9952,6 +10493,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -10469,7 +11039,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -10492,7 +11069,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -10505,7 +11089,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -10518,7 +11109,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -10531,7 +11129,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -11144,6 +11749,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -11661,7 +12295,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -11684,7 +12325,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -11697,7 +12345,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -11710,7 +12365,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -11723,7 +12385,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -12391,6 +13060,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -12908,7 +13606,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -12931,7 +13636,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -12944,7 +13656,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -12957,7 +13676,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -12970,7 +13696,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -13440,6 +14173,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -14051,7 +14813,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -14074,7 +14843,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Namespace
+                        <div
+                          class="badge flat"
+                        >
+                          Namespace
+                        </div>
+                        <div>
+                          Namespace
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -14097,7 +14873,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Chart
+                        <div
+                          class="badge flat"
+                        >
+                          Chart
+                        </div>
+                        <div>
+                          Chart
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -14120,7 +14903,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Revision
+                        <div
+                          class="badge flat"
+                        >
+                          Revision
+                        </div>
+                        <div>
+                          Revision
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -14143,7 +14933,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -14156,7 +14953,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -14169,7 +14973,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Status
+                        <div
+                          class="badge flat"
+                        >
+                          Status
+                        </div>
+                        <div>
+                          Status
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -14192,7 +15003,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Updated
+                        <div
+                          class="badge flat"
+                        >
+                          Updated
+                        </div>
+                        <div>
+                          Updated
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -14438,6 +15256,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -14955,7 +15802,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -14978,7 +15832,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -14991,7 +15852,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -15004,7 +15872,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -15017,7 +15892,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -15500,6 +16382,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -16017,7 +16928,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -16040,7 +16958,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -16053,7 +16978,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -16066,7 +16998,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -16079,7 +17018,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -16905,6 +17851,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -17422,7 +18397,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -17445,7 +18427,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -17458,7 +18447,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -17471,7 +18467,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -17484,7 +18487,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -17926,6 +18936,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -18443,7 +19482,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -18466,7 +19512,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -18479,7 +19532,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -18492,7 +19552,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -18505,7 +19572,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -19172,6 +20246,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -19689,7 +20792,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -19712,7 +20822,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -19725,7 +20842,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -19738,7 +20862,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -19751,7 +20882,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -20416,6 +21554,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -20933,7 +22100,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -20956,7 +22130,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -20969,7 +22150,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -20982,7 +22170,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -20995,7 +22190,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -21608,6 +22810,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -22125,7 +23356,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -22148,7 +23386,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -22161,7 +23406,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -22174,7 +23426,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -22187,7 +23446,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -22800,6 +24066,35 @@ exports[`installing helm chart from new tab > given tab for installing chart was
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -23317,7 +24612,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -23340,7 +24642,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Description
+                        <div
+                          class="badge flat"
+                        >
+                          Description
+                        </div>
+                        <div>
+                          Description
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -23353,7 +24662,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -23366,7 +24682,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -23379,7 +24702,14 @@ exports[`installing helm chart from new tab > given tab for installing chart was
                       <div
                         class="content"
                       >
-                        Repository
+                        <div
+                          class="badge flat"
+                        >
+                          Repository
+                        </div>
+                        <div>
+                          Repository
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"

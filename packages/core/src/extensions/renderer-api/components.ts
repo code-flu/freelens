@@ -72,6 +72,7 @@ export {
 export * from "../../renderer/components/add-remove-buttons";
 export * from "../../renderer/components/avatar";
 export * from "../../renderer/components/badge";
+export { Card, type CardProps } from "../../renderer/components/card";
 export * from "../../renderer/components/chart";
 export * from "../../renderer/components/checkbox";
 // Explicit rather than a star export: the contract is the components and their
@@ -105,6 +106,7 @@ export * from "../../renderer/components/events";
 export * from "../../renderer/components/file-picker";
 export * from "../../renderer/components/gutter";
 export * from "../../renderer/components/horizontal-line";
+export * from "../../renderer/components/image-reference";
 export * from "../../renderer/components/input";
 export * from "../../renderer/components/item-object-list";
 export * from "../../renderer/components/kube-object";
@@ -147,8 +149,9 @@ export * from "../../renderer/components/no-items";
 // props, not the hook that keeps the order or the drag-and-drop library.
 export { OrderableItem, type OrderableItemProps } from "../../renderer/components/orderable-list/orderable-item";
 export { OrderableList, type OrderableListProps } from "../../renderer/components/orderable-list/orderable-list";
-// Explicit rather than a star export: the contract is the two cards and their
-// props, whatever else the module comes to hold.
+// Explicit rather than a star export: the contract is the two cards, the chart
+// that takes the props of the status card, and their props, whatever else the
+// module comes to hold.
 export {
   CapacityCard,
   type CapacityCardLabels,
@@ -157,6 +160,8 @@ export {
   type StatusCardProps,
   type StatusCardStatus,
   type StatusCardTone,
+  StatusChart,
+  type StatusChartProps,
 } from "../../renderer/components/overview-cards";
 export * from "../../renderer/components/path-picker";
 export * from "../../renderer/components/radio";

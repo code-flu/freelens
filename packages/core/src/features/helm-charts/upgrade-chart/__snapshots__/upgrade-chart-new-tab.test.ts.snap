@@ -30,6 +30,35 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -641,7 +670,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -664,7 +700,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Namespace
+                        <div
+                          class="badge flat"
+                        >
+                          Namespace
+                        </div>
+                        <div>
+                          Namespace
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -687,7 +730,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Chart
+                        <div
+                          class="badge flat"
+                        >
+                          Chart
+                        </div>
+                        <div>
+                          Chart
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -710,7 +760,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Revision
+                        <div
+                          class="badge flat"
+                        >
+                          Revision
+                        </div>
+                        <div>
+                          Revision
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -733,7 +790,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -746,7 +810,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -759,7 +830,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Status
+                        <div
+                          class="badge flat"
+                        >
+                          Status
+                        </div>
+                        <div>
+                          Status
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -782,7 +860,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Updated
+                        <div
+                          class="badge flat"
+                        >
+                          Updated
+                        </div>
+                        <div>
+                          Updated
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -914,6 +999,35 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -1525,7 +1639,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -1548,7 +1669,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Namespace
+                        <div
+                          class="badge flat"
+                        >
+                          Namespace
+                        </div>
+                        <div>
+                          Namespace
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -1571,7 +1699,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Chart
+                        <div
+                          class="badge flat"
+                        >
+                          Chart
+                        </div>
+                        <div>
+                          Chart
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -1594,7 +1729,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Revision
+                        <div
+                          class="badge flat"
+                        >
+                          Revision
+                        </div>
+                        <div>
+                          Revision
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -1617,7 +1759,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -1630,7 +1779,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -1643,7 +1799,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Status
+                        <div
+                          class="badge flat"
+                        >
+                          Status
+                        </div>
+                        <div>
+                          Status
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -1666,7 +1829,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Updated
+                        <div
+                          class="badge flat"
+                        >
+                          Updated
+                        </div>
+                        <div>
+                          Updated
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -1941,6 +2111,35 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -2552,7 +2751,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -2575,7 +2781,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Namespace
+                        <div
+                          class="badge flat"
+                        >
+                          Namespace
+                        </div>
+                        <div>
+                          Namespace
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -2598,7 +2811,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Chart
+                        <div
+                          class="badge flat"
+                        >
+                          Chart
+                        </div>
+                        <div>
+                          Chart
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -2621,7 +2841,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Revision
+                        <div
+                          class="badge flat"
+                        >
+                          Revision
+                        </div>
+                        <div>
+                          Revision
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -2644,7 +2871,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -2657,7 +2891,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -2670,7 +2911,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Status
+                        <div
+                          class="badge flat"
+                        >
+                          Status
+                        </div>
+                        <div>
+                          Status
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -2693,7 +2941,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Updated
+                        <div
+                          class="badge flat"
+                        >
+                          Updated
+                        </div>
+                        <div>
+                          Updated
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -3022,6 +3277,35 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -3633,7 +3917,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -3656,7 +3947,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Namespace
+                        <div
+                          class="badge flat"
+                        >
+                          Namespace
+                        </div>
+                        <div>
+                          Namespace
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -3679,7 +3977,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Chart
+                        <div
+                          class="badge flat"
+                        >
+                          Chart
+                        </div>
+                        <div>
+                          Chart
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -3702,7 +4007,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Revision
+                        <div
+                          class="badge flat"
+                        >
+                          Revision
+                        </div>
+                        <div>
+                          Revision
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -3725,7 +4037,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -3738,7 +4057,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -3751,7 +4077,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Status
+                        <div
+                          class="badge flat"
+                        >
+                          Status
+                        </div>
+                        <div>
+                          Status
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -3774,7 +4107,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Updated
+                        <div
+                          class="badge flat"
+                        >
+                          Updated
+                        </div>
+                        <div>
+                          Updated
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -4139,6 +4479,35 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -4750,7 +5119,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -4773,7 +5149,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Namespace
+                        <div
+                          class="badge flat"
+                        >
+                          Namespace
+                        </div>
+                        <div>
+                          Namespace
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -4796,7 +5179,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Chart
+                        <div
+                          class="badge flat"
+                        >
+                          Chart
+                        </div>
+                        <div>
+                          Chart
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -4819,7 +5209,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Revision
+                        <div
+                          class="badge flat"
+                        >
+                          Revision
+                        </div>
+                        <div>
+                          Revision
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -4842,7 +5239,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -4855,7 +5259,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -4868,7 +5279,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Status
+                        <div
+                          class="badge flat"
+                        >
+                          Status
+                        </div>
+                        <div>
+                          Status
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -4891,7 +5309,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Updated
+                        <div
+                          class="badge flat"
+                        >
+                          Updated
+                        </div>
+                        <div>
+                          Updated
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -5413,6 +5838,35 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -6024,7 +6478,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -6047,7 +6508,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Namespace
+                        <div
+                          class="badge flat"
+                        >
+                          Namespace
+                        </div>
+                        <div>
+                          Namespace
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -6070,7 +6538,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Chart
+                        <div
+                          class="badge flat"
+                        >
+                          Chart
+                        </div>
+                        <div>
+                          Chart
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -6093,7 +6568,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Revision
+                        <div
+                          class="badge flat"
+                        >
+                          Revision
+                        </div>
+                        <div>
+                          Revision
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -6116,7 +6598,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -6129,7 +6618,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -6142,7 +6638,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Status
+                        <div
+                          class="badge flat"
+                        >
+                          Status
+                        </div>
+                        <div>
+                          Status
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -6165,7 +6668,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Updated
+                        <div
+                          class="badge flat"
+                        >
+                          Updated
+                        </div>
+                        <div>
+                          Updated
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -6689,6 +7199,35 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -7300,7 +7839,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Name
+                        <div
+                          class="badge flat"
+                        >
+                          Name
+                        </div>
+                        <div>
+                          Name
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -7323,7 +7869,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Namespace
+                        <div
+                          class="badge flat"
+                        >
+                          Namespace
+                        </div>
+                        <div>
+                          Namespace
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -7346,7 +7899,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Chart
+                        <div
+                          class="badge flat"
+                        >
+                          Chart
+                        </div>
+                        <div>
+                          Chart
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -7369,7 +7929,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Revision
+                        <div
+                          class="badge flat"
+                        >
+                          Revision
+                        </div>
+                        <div>
+                          Revision
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -7392,7 +7959,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Version
+                        <div
+                          class="badge flat"
+                        >
+                          Version
+                        </div>
+                        <div>
+                          Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -7405,7 +7979,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        App Version
+                        <div
+                          class="badge flat"
+                        >
+                          App Version
+                        </div>
+                        <div>
+                          App Version
+                        </div>
                       </div>
                       <div
                         class="resize-handle"
@@ -7418,7 +7999,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Status
+                        <div
+                          class="badge flat"
+                        >
+                          Status
+                        </div>
+                        <div>
+                          Status
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"
@@ -7441,7 +8029,14 @@ exports[`New Upgrade Helm Chart Dock Tab > given a namespace is selected > when 
                       <div
                         class="content"
                       >
-                        Updated
+                        <div
+                          class="badge flat"
+                        >
+                          Updated
+                        </div>
+                        <div>
+                          Updated
+                        </div>
                       </div>
                       <i
                         class="Icon sortIcon material focusable"

@@ -44,6 +44,7 @@ exports[`disable kube object detail items when cluster is not relevant > given e
           />
           <i
             class="Icon material interactive focusable"
+            data-testid="kube-object-details-close"
             tabindex="0"
           >
             <span
@@ -53,7 +54,9 @@ exports[`disable kube object detail items when cluster is not relevant > given e
               close
             </span>
           </i>
-          <div>
+          <div
+            data-testid="tooltip-content-for-kube-object-details-close"
+          >
             Close
           </div>
         </div>
@@ -61,61 +64,65 @@ exports[`disable kube object detail items when cluster is not relevant > given e
           class="drawer-content flex flex-col grow shrink-0 basis-0"
         >
           <div
-            class="DrawerItem"
+            class="contents"
           >
-            <span
-              class="name"
-            >
-              Name
-            </span>
-            <span
-              class="value"
-            >
-              some-name
-            </span>
-          </div>
-          <div
-            class="DrawerItem"
-          >
-            <span
-              class="name"
-            >
-              Namespace
-            </span>
-            <span
-              class="value"
-            >
-              <a
-                href="/workloads?kube-details=%2Fapi%2Fv1%2Fnamespaces%2Fsome-namespace&kube-selected=%2Fapi%2Fsome-api-version%2Fnamespaces%2Fsome-namespace%2Fsome-kind%2Fsome-name"
-              >
-                <div
-                  class="badge flat"
-                >
-                  some-namespace
-                </div>
-                <div>
-                  some-namespace
-                </div>
-              </a>
-            </span>
-          </div>
-          <div
-            data-testid="some-kube-object-detail-item"
-          >
-            Some detail
-          </div>
-          <div>
             <div
-              class="DrawerTitle title"
+              class="DrawerItem"
             >
-              <span>
-                Events
+              <span
+                class="name"
+              >
+                Name
+              </span>
+              <span
+                class="value"
+              >
+                some-name
               </span>
             </div>
             <div
-              class="empty"
+              class="DrawerItem"
             >
-              No events found
+              <span
+                class="name"
+              >
+                Namespace
+              </span>
+              <span
+                class="value"
+              >
+                <a
+                  href="/workloads?kube-details=%2Fapi%2Fv1%2Fnamespaces%2Fsome-namespace&kube-selected=%2Fapi%2Fsome-api-version%2Fnamespaces%2Fsome-namespace%2Fsome-kind%2Fsome-name"
+                >
+                  <div
+                    class="badge flat"
+                  >
+                    some-namespace
+                  </div>
+                  <div>
+                    some-namespace
+                  </div>
+                </a>
+              </span>
+            </div>
+            <div
+              data-testid="some-kube-object-detail-item"
+            >
+              Some detail
+            </div>
+            <div>
+              <div
+                class="DrawerTitle title"
+              >
+                <span>
+                  Events
+                </span>
+              </div>
+              <div
+                class="empty"
+              >
+                No events found
+              </div>
             </div>
           </div>
         </div>
@@ -148,6 +155,35 @@ exports[`disable kube object detail items when cluster is not relevant > given e
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -854,6 +890,7 @@ exports[`disable kube object detail items when cluster is not relevant > given e
           />
           <i
             class="Icon material interactive focusable"
+            data-testid="kube-object-details-close"
             tabindex="0"
           >
             <span
@@ -863,7 +900,9 @@ exports[`disable kube object detail items when cluster is not relevant > given e
               close
             </span>
           </i>
-          <div>
+          <div
+            data-testid="tooltip-content-for-kube-object-details-close"
+          >
             Close
           </div>
         </div>
@@ -871,56 +910,60 @@ exports[`disable kube object detail items when cluster is not relevant > given e
           class="drawer-content flex flex-col grow shrink-0 basis-0"
         >
           <div
-            class="DrawerItem"
+            class="contents"
           >
-            <span
-              class="name"
-            >
-              Name
-            </span>
-            <span
-              class="value"
-            >
-              some-name
-            </span>
-          </div>
-          <div
-            class="DrawerItem"
-          >
-            <span
-              class="name"
-            >
-              Namespace
-            </span>
-            <span
-              class="value"
-            >
-              <a
-                href="/workloads?kube-details=%2Fapi%2Fv1%2Fnamespaces%2Fsome-namespace&kube-selected=%2Fapi%2Fsome-api-version%2Fnamespaces%2Fsome-namespace%2Fsome-kind%2Fsome-name"
-              >
-                <div
-                  class="badge flat"
-                >
-                  some-namespace
-                </div>
-                <div>
-                  some-namespace
-                </div>
-              </a>
-            </span>
-          </div>
-          <div>
             <div
-              class="DrawerTitle title"
+              class="DrawerItem"
             >
-              <span>
-                Events
+              <span
+                class="name"
+              >
+                Name
+              </span>
+              <span
+                class="value"
+              >
+                some-name
               </span>
             </div>
             <div
-              class="empty"
+              class="DrawerItem"
             >
-              No events found
+              <span
+                class="name"
+              >
+                Namespace
+              </span>
+              <span
+                class="value"
+              >
+                <a
+                  href="/workloads?kube-details=%2Fapi%2Fv1%2Fnamespaces%2Fsome-namespace&kube-selected=%2Fapi%2Fsome-api-version%2Fnamespaces%2Fsome-namespace%2Fsome-kind%2Fsome-name"
+                >
+                  <div
+                    class="badge flat"
+                  >
+                    some-namespace
+                  </div>
+                  <div>
+                    some-namespace
+                  </div>
+                </a>
+              </span>
+            </div>
+            <div>
+              <div
+                class="DrawerTitle title"
+              >
+                <span>
+                  Events
+                </span>
+              </div>
+              <div
+                class="empty"
+              >
+                No events found
+              </div>
             </div>
           </div>
         </div>
@@ -953,6 +996,35 @@ exports[`disable kube object detail items when cluster is not relevant > given e
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >
@@ -1659,6 +1731,7 @@ exports[`disable kube object detail items when cluster is not relevant > given n
           />
           <i
             class="Icon material interactive focusable"
+            data-testid="kube-object-details-close"
             tabindex="0"
           >
             <span
@@ -1668,7 +1741,9 @@ exports[`disable kube object detail items when cluster is not relevant > given n
               close
             </span>
           </i>
-          <div>
+          <div
+            data-testid="tooltip-content-for-kube-object-details-close"
+          >
             Close
           </div>
         </div>
@@ -1676,56 +1751,60 @@ exports[`disable kube object detail items when cluster is not relevant > given n
           class="drawer-content flex flex-col grow shrink-0 basis-0"
         >
           <div
-            class="DrawerItem"
+            class="contents"
           >
-            <span
-              class="name"
-            >
-              Name
-            </span>
-            <span
-              class="value"
-            >
-              some-name
-            </span>
-          </div>
-          <div
-            class="DrawerItem"
-          >
-            <span
-              class="name"
-            >
-              Namespace
-            </span>
-            <span
-              class="value"
-            >
-              <a
-                href="/workloads?kube-details=%2Fapi%2Fv1%2Fnamespaces%2Fsome-namespace&kube-selected=%2Fapi%2Fsome-api-version%2Fnamespaces%2Fsome-namespace%2Fsome-kind%2Fsome-name"
-              >
-                <div
-                  class="badge flat"
-                >
-                  some-namespace
-                </div>
-                <div>
-                  some-namespace
-                </div>
-              </a>
-            </span>
-          </div>
-          <div>
             <div
-              class="DrawerTitle title"
+              class="DrawerItem"
             >
-              <span>
-                Events
+              <span
+                class="name"
+              >
+                Name
+              </span>
+              <span
+                class="value"
+              >
+                some-name
               </span>
             </div>
             <div
-              class="empty"
+              class="DrawerItem"
             >
-              No events found
+              <span
+                class="name"
+              >
+                Namespace
+              </span>
+              <span
+                class="value"
+              >
+                <a
+                  href="/workloads?kube-details=%2Fapi%2Fv1%2Fnamespaces%2Fsome-namespace&kube-selected=%2Fapi%2Fsome-api-version%2Fnamespaces%2Fsome-namespace%2Fsome-kind%2Fsome-name"
+                >
+                  <div
+                    class="badge flat"
+                  >
+                    some-namespace
+                  </div>
+                  <div>
+                    some-namespace
+                  </div>
+                </a>
+              </span>
+            </div>
+            <div>
+              <div
+                class="DrawerTitle title"
+              >
+                <span>
+                  Events
+                </span>
+              </div>
+              <div
+                class="empty"
+              >
+                No events found
+              </div>
             </div>
           </div>
         </div>
@@ -1758,6 +1837,35 @@ exports[`disable kube object detail items when cluster is not relevant > given n
               class="loadingClusterName"
             />
           </div>
+          <button
+            aria-keyshortcuts="Shift+Meta+P"
+            aria-label="Search"
+            class="sidebarSearch"
+            data-testid="sidebar-search"
+            title="Open the command palette"
+            type="button"
+          >
+            <i
+              class="Icon material focusable small"
+            >
+              <span
+                class="icon"
+                data-icon-name="search"
+              >
+                search
+              </span>
+            </i>
+            <span
+              class="label"
+            >
+              Search
+            </span>
+            <kbd
+              class="shortcut"
+            >
+              Shift+Cmd+P
+            </kbd>
+          </button>
           <div
             class="OrderableList sidebarNav sidebar-active-status"
           >

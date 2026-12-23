@@ -1,6 +1,6 @@
 {
   "name": "@freelensapp/core",
-  "version": "2.1.0-0",
+  "version": "2.2.1-0",
   "private": true,
   "description": "Freelens Core",
   "keywords": [],
@@ -48,14 +48,16 @@
     "tsconfig.json"
   ],
   "scripts": {
-    "clean:dist": "pnpm dlx rimraf@6.1.4 dist static/build",
-    "test:unit": "TZ=UTC vitest run -c ../../vitest.config.ts --project @freelensapp/core",
-    "test:watch": "TZ=UTC vitest -c ../../vitest.config.ts --project @freelensapp/core"
+    "clean:dist": "pnpm dlx rimraf@6.1.5 dist static/build",
+    "test:unit": "TZ=UTC vitest run -c ../../vitest.config.mts --project @freelensapp/core",
+    "test:watch": "TZ=UTC vitest -c ../../vitest.config.mts --project @freelensapp/core"
   },
   "dependencies": {
     "@dnd-kit/core": "catalog:",
     "@dnd-kit/sortable": "catalog:",
     "@dnd-kit/utilities": "catalog:",
+    "@emotion/react": "catalog:",
+    "@emotion/styled": "catalog:",
     "@freelensapp/animate": "workspace:^",
     "@freelensapp/application": "workspace:^",
     "@freelensapp/application-for-electron-main": "workspace:^",
@@ -95,6 +97,10 @@
     "@ogre-tools/injectable": "catalog:",
     "@ogre-tools/injectable-extension-for-mobx": "catalog:",
     "@ogre-tools/injectable-react": "catalog:",
+    "@sigstore/bundle": "catalog:",
+    "@sigstore/protobuf-specs": "catalog:",
+    "@sigstore/tuf": "catalog:",
+    "@sigstore/verify": "catalog:",
     "@xterm/addon-fit": "catalog:",
     "@xterm/addon-web-links": "catalog:",
     "@xterm/xterm": "catalog:",
@@ -129,17 +135,19 @@
     "react-select": "catalog:",
     "react-window": "catalog:",
     "rfc6902": "catalog:",
+    "safe-stable-stringify": "catalog:",
     "selfsigned": "catalog:",
     "tar": "catalog:",
     "tcp-port-used": "catalog:",
     "tempy": "catalog:",
     "triple-beam": "catalog:",
+    "tuf-js": "catalog:",
     "undici": "catalog:",
     "uuid": "catalog:",
     "verkit": "catalog:",
     "winston": "catalog:",
-    "winston-transport": "catalog:",
     "ws": "catalog:",
+    "yaml": "catalog:",
     "zod": "catalog:"
   },
   "devDependencies": {
@@ -175,7 +183,8 @@
     "typescript": "catalog:",
     "vitest": "catalog:",
     "vitest-canvas-mock": "catalog:",
-    "vitest-mock-extended": "catalog:"
+    "vitest-mock-extended": "catalog:",
+    "winston-transport": "catalog:"
   },
   "engines": {
     "node": "^24.0.0"

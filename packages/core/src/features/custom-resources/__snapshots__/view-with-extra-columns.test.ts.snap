@@ -29,6 +29,35 @@ exports[`Viewing Custom Resources with extra columns > renders 1`] = `
             class="loadingClusterName"
           />
         </div>
+        <button
+          aria-keyshortcuts="Shift+Meta+P"
+          aria-label="Search"
+          class="sidebarSearch"
+          data-testid="sidebar-search"
+          title="Open the command palette"
+          type="button"
+        >
+          <i
+            class="Icon material focusable small"
+          >
+            <span
+              class="icon"
+              data-icon-name="search"
+            >
+              search
+            </span>
+          </i>
+          <span
+            class="label"
+          >
+            Search
+          </span>
+          <kbd
+            class="shortcut"
+          >
+            Shift+Cmd+P
+          </kbd>
+        </button>
         <div
           class="OrderableList sidebarNav sidebar-active-status"
         >
@@ -528,7 +557,14 @@ exports[`Viewing Custom Resources with extra columns > renders 1`] = `
                     <div
                       class="content"
                     >
-                      Name
+                      <div
+                        class="badge flat"
+                      >
+                        Name
+                      </div>
+                      <div>
+                        Name
+                      </div>
                     </div>
                     <i
                       class="Icon sortIcon material focusable"
@@ -552,7 +588,14 @@ exports[`Viewing Custom Resources with extra columns > renders 1`] = `
                     <div
                       class="content"
                     >
-                      Some Column
+                      <div
+                        class="badge flat"
+                      >
+                        Some Column
+                      </div>
+                      <div>
+                        Some Column
+                      </div>
                     </div>
                     <i
                       class="Icon sortIcon material focusable"
@@ -575,7 +618,14 @@ exports[`Viewing Custom Resources with extra columns > renders 1`] = `
                     <div
                       class="content"
                     >
-                      Age
+                      <div
+                        class="badge flat"
+                      >
+                        Age
+                      </div>
+                      <div>
+                        Age
+                      </div>
                     </div>
                     <i
                       class="Icon sortIcon material focusable"
